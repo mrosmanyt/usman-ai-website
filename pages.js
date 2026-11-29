@@ -4,11 +4,11 @@
    ========================================================================== */
 (function () {
     "use strict";
-    var WA = "923489057646";
+    var WA = "923410133433";
 
     /* WhatsApp: every enquiry goes to the owner's single number.
        No rotation. */
-    var WA_NUMBERS = ["923489057646"];
+    var WA_NUMBERS = ["923410133433"];
     function nextWa() { return WA_NUMBERS[0]; }
     window.mdcNextWa = nextWa;
 

@@ -1939,15 +1939,15 @@ const TOOLS_DATABASE = [
 if (window.MDC_CMS && typeof window.MDC_CMS.tools === "function") { try { window.MDC_CMS.tools(TOOLS_DATABASE); } catch (e) { console.warn(e); } }
 
 // Official WhatsApp number — the owner's single store line
-const WHATSAPP_NUMBERS = ["923489057646"];
+const WHATSAPP_NUMBERS = ["923410133433"];
 let waCounter = 0;
 function getWhatsAppNumber() {
     const num = WHATSAPP_NUMBERS[waCounter % WHATSAPP_NUMBERS.length];
     waCounter++;
     return num;
 }
-const WHATSAPP_NUMBER = "+923489057646";
-const WHATSAPP_NUMBER_2 = "+923489057646";
+const WHATSAPP_NUMBER = "+923410133433";
+const WHATSAPP_NUMBER_2 = "+923410133433";
 
 // Tools flagged as Best Seller / Popular (shown with ribbons + boosted in popularity sort)
 const BESTSELLER_IDS = ["chatgpt-go-6m", "capcut-pro-1m", "gemini-pro-12m"];
