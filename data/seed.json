@@ -513,7 +513,7 @@
    },
    {
     "id": "vpn-security",
-    "label": "VPNs & Security"
+    "label": "Software & Security"
    }
   ],
   "items": [
@@ -1073,36 +1073,6 @@
     "image": ""
    },
    {
-    "id": "nordvpn-monthly",
-    "name": "Nord VPN",
-    "category": "vpn-security",
-    "duration": "Monthly Access",
-    "price": 2500,
-    "originalPrice": 4500,
-    "setup": "Activated on Client Email",
-    "desc": "Unlock secure virtual networks. Features high-speed server tunnels, Threat Protection malware blocking, and access on up to 10 devices.",
-    "specs": "Activated on Client Email\n6,000+ Fast Servers Access\nAdvanced threat block engine\nPrivate double-hop VPN",
-    "stock": "in",
-    "ribbon": "",
-    "badge": "",
-    "image": ""
-   },
-   {
-    "id": "surfshark-monthly",
-    "name": "Surfshark VPN",
-    "category": "vpn-security",
-    "duration": "Monthly Access",
-    "price": 400,
-    "originalPrice": 1500,
-    "setup": "Shared Premium Account",
-    "desc": "High-speed browsing VPN featuring unlimited simultaneous device installations, CleanWeb advertisement block, and strict no-logs protocols.",
-    "specs": "Fast Shared Account Profile\nCleanWeb ads blocking utility\n3,200+ secure server locations\nUnlimited device connections",
-    "stock": "in",
-    "ribbon": "",
-    "badge": "",
-    "image": ""
-   },
-   {
     "id": "adobe-12m",
     "name": "Adobe Full Bundle Plan",
     "category": "creative",
@@ -1217,21 +1187,6 @@
     "setup": "Activated on Client Email",
     "desc": "Unlock Picsart Pro advanced AI image generation, design templates, photo filters, custom fonts, and high-res exports.",
     "specs": "Full Premium assets access\nAI Design Studio Tools\nNo ads or watermarks\n11 Months Duration Support",
-    "stock": "in",
-    "ribbon": "",
-    "badge": "",
-    "image": ""
-   },
-   {
-    "id": "key-hma",
-    "name": "HMA VPN Key",
-    "category": "vpn-security",
-    "duration": "Yearly License Key",
-    "price": 5500,
-    "originalPrice": 12000,
-    "setup": "License Key Delivery",
-    "desc": "Official HideMyAss (HMA) VPN subscription activation retail license key. Access global high-speed servers.",
-    "specs": "Secure encryption tunnels\nAccess 1100+ servers\nSupports up to 5 devices\n12 Months Full Warranty",
     "stock": "in",
     "ribbon": "",
     "badge": "",
@@ -2227,21 +2182,6 @@
     "image": ""
    },
    {
-    "id": "surfshark-2m",
-    "name": "Surfshark VPN",
-    "category": "vpn-security",
-    "duration": "2 Months Plan",
-    "price": 1900,
-    "originalPrice": 1900,
-    "setup": "Ready-Made Account",
-    "desc": "Surfshark VPN account for 2 months with full warranty. A longer plan than the monthly shared login.",
-    "specs": "Surfshark VPN account\n2 months access\nFull warranty\nSetup help on WhatsApp",
-    "stock": "in",
-    "ribbon": "",
-    "badge": "",
-    "image": ""
-   },
-   {
     "id": "notion-business-3m",
     "name": "Notion Business",
     "category": "creative",
@@ -2452,21 +2392,6 @@
     "setup": "Plan confirmed on WhatsApp",
     "desc": "A three-plan LinkedIn menu with no single price. The Career, Business and Sales Navigator rows on this page keep their own PKR prices.",
     "specs": "Three LinkedIn plans in one menu\nPrice on request\nSeparate from the priced vouchers\nApplied on your own profile",
-    "stock": "in",
-    "ribbon": "",
-    "badge": "",
-    "image": ""
-   },
-   {
-    "id": "surfshark-2m-coupon",
-    "name": "Surfshark VPN",
-    "category": "vpn-security",
-    "duration": "2 Months Coupon",
-    "price": 850,
-    "originalPrice": 850,
-    "setup": "Coupon Delivery",
-    "desc": "A Surfshark coupon for 2 months. This is a coupon, not the 2-month ready-made account listed separately.",
-    "specs": "2-month Surfshark coupon\nCoupon delivered on WhatsApp\nSeparate from the 2-month account\nWarranty confirmed on WhatsApp",
     "stock": "in",
     "ribbon": "",
     "badge": "",
