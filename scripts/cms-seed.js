@@ -7,7 +7,7 @@
 // It starts a tiny local web server, opens the homepage in headless Chromium and reads it.
 const fs = require("fs"), path = require("path"), http = require("http");
 const ROOT = path.join(__dirname, "..");
-const SITE = "https://usmanai.store";
+const SITE = "https://www.usmanaiwala.store";
 let chromium; try { ({ chromium } = require("playwright")); } catch (e) { console.error("Install Playwright first: npm i playwright"); process.exit(1); }
 
 const TYPES = { ".html": "text/html", ".js": "application/javascript", ".css": "text/css", ".json": "application/json", ".webp": "image/webp", ".png": "image/png", ".svg": "image/svg+xml" };

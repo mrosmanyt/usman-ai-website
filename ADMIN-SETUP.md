@@ -64,9 +64,9 @@ After this, you can switch Postly accounts back on: in `design/cloud-config.js`,
 In **Staff & roles**, add each person with a role and a temporary password, then send it to them privately. They choose their own password at their first sign-in.
 
 ### Step 10 (optional): Email alerts for new enquiries
-1. Create a free account at **resend.com** and verify your domain (`usmanai.store`).
+1. Create a free account at **resend.com** and verify your domain (`usmanaiwala.store`).
 2. Create an API key and add it in Vercel as **`RESEND_API_KEY`**.
-3. Add **`NOTIFY_FROM`**, for example `USMAN AI <alerts@usmanai.store>`.
+3. Add **`NOTIFY_FROM`**, for example `USMAN AI <alerts@usmanaiwala.store>`.
 4. Redeploy.
 5. In **Settings → Email alerts**, switch alerts on, add your email, and press **Send a test email**.
 

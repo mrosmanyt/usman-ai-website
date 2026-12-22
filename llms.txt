@@ -3,14 +3,14 @@
 Usman AI is an online store for AI tools and subscriptions (ChatGPT, Gemini, Google AI Ultra / Veo, Canva Pro, CapCut Pro, Cursor and 60+ more), with prices in PKR, delivery and ordering on WhatsApp, and warranty support.
 
 ## Pages
-- Home / store: https://www.usmanai.store/
-- All tools & prices: https://www.usmanai.store/tools/
-- About: https://www.usmanai.store/about/
-- Contact: https://www.usmanai.store/contact-us/
-- Privacy policy: https://www.usmanai.store/privacy.html
-- Terms: https://www.usmanai.store/terms.html
-- Blog & guides (45 guides, updated 2026-12-22): https://www.usmanai.store/blog/
-- Blog RSS feed: https://www.usmanai.store/blog/feed.xml
+- Home / store: https://www.usmanaiwala.store/
+- All tools & prices: https://www.usmanaiwala.store/tools/
+- About: https://www.usmanaiwala.store/about/
+- Contact: https://www.usmanaiwala.store/contact-us/
+- Privacy policy: https://www.usmanaiwala.store/privacy.html
+- Terms: https://www.usmanaiwala.store/terms.html
+- Blog & guides (45 guides, updated 2026-12-22): https://www.usmanaiwala.store/blog/
+- Blog RSS feed: https://www.usmanaiwala.store/blog/feed.xml
 
 
 ## Blog
@@ -18,4 +18,4 @@ Guides on AI tools, Adobe Creative Cloud, Google AI Ultra, CapCut Pro, Canva and
 
 ## Contact
 - WhatsApp: +92 341 0133433 (https://wa.me/923410133433)
-- Email: support@usmanai.store
+- Email: support@usmanaiwala.store

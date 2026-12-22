@@ -4,9 +4,9 @@
 // Environment variables (Vercel → Settings → Environment Variables):
 //   POLLINATIONS_API_KEY = sk_...   (text + images through Pollinations)
 //   OPENAI_API_KEY       = sk-...   (optional: text through OpenAI instead)
-//   ALLOWED_ORIGINS      = https://usman-ai-website.vercel.app,https://usmanai.store (optional)
+//   ALLOWED_ORIGINS      = https://usman-ai-website.vercel.app,https://usmanaiwala.store (optional)
 
-const DEFAULT_ORIGINS = ["https://usman-ai-website.vercel.app", "https://usmanai.store", "http://localhost:8765"];
+const DEFAULT_ORIGINS = ["https://usman-ai-website.vercel.app", "https://www.usmanaiwala.store", "https://usmanaiwala.store", "http://localhost:8765"];
 const hits = new Map(); // best-effort per-IP limit (resets when the function instance restarts)
 
 function allowed(req) {

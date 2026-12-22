@@ -2351,7 +2351,7 @@ function renderTools(tools = TOOLS_DATABASE) {
                 `💰 Price: on request\n` +
                 `⚙️ Setup: ${tool.setup}\n\n` +
                 `Please tell me the price and how this plan is delivered.\n` +
-                `Source: usmanai.store`
+                `Source: usmanaiwala.store`
             )
             : (
                 `Hello USMAN AI! I want to buy:\n\n` +
@@ -2360,7 +2360,7 @@ function renderTools(tools = TOOLS_DATABASE) {
                 `💰 Price: ${checkoutPriceStr}\n` +
                 `⚙️ Setup: ${tool.setup}\n\n` +
                 `Please share payment details (EasyPaisa/JazzCash/Bank) and setup instructions.\n` +
-                `Source: usmanai.store`
+                `Source: usmanaiwala.store`
             )
         );
         const checkoutURL = `https://wa.me/${getWhatsAppNumber()}?text=${waText}`;

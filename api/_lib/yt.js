@@ -4,7 +4,7 @@
 //   GET /api/yt?img=VIDEO_ID  → the video's thumbnail (JPG), served from this site so the editor can use it
 // No API key needed: it uses YouTube's public oEmbed endpoint and thumbnail images.
 
-const DEFAULT_ORIGINS = ["https://usman-ai-website.vercel.app", "https://usmanai.store", "http://localhost:8765"];
+const DEFAULT_ORIGINS = ["https://usman-ai-website.vercel.app", "https://www.usmanaiwala.store", "https://usmanaiwala.store", "http://localhost:8765"];
 const ID = /^[A-Za-z0-9_-]{11}$/;
 
 function allowed(req) {

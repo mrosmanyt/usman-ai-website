@@ -120,7 +120,7 @@
         }
         if (quoted && total > 0) totalStr += " plus " + quoted + " item(s) at price on request";
         msg += "\nTotal: " + totalStr + "\n\n";
-        msg += "Please share payment details (EasyPaisa/JazzCash/Bank) and setup steps.\nSource: usmanai.store";
+        msg += "Please share payment details (EasyPaisa/JazzCash/Bank) and setup steps.\nSource: usmanaiwala.store";
         return msg;
     }
 

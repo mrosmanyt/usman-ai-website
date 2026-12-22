@@ -49,7 +49,7 @@
             gen.addEventListener("click", function () {
                 var name = (input.value || "").trim().replace(/\s+/g, "-").replace(/[^A-Za-z0-9_-]/g, "");
                 if (!name) { out.value = "Please enter your name or ID first."; return; }
-                out.value = "https://www.usmanai.store/?ref=" + encodeURIComponent(name);
+                out.value = "https://www.usmanaiwala.store/?ref=" + encodeURIComponent(name);
             });
             if (copy) copy.addEventListener("click", function () {
                 if (out.value.indexOf("http") === 0 && navigator.clipboard) {
@@ -163,7 +163,7 @@
                 
                 var msg = "Hello USMAN AI! I want to buy:\n\n\u{1F6CD}️ Tool: " + t.name +
                     "\n⏱️ Plan: " + t.duration + "\n\u{1F4B0} Price: " + checkoutPriceStr +
-                    "\n\nPlease share payment & setup details.\nSource: usmanai.store";
+                    "\n\nPlease share payment & setup details.\nSource: usmanaiwala.store";
                 return '<div style="margin-bottom:8px"><b>' + esc(t.name) + '</b> (' + esc(t.duration) + ')<br>' +
                     '<span style="color:#10b981;font-weight:700">' + priceStr + '</span> ' +
                     '<span style="text-decoration:line-through;color:#888;font-size:.8em">' + originalPriceStr + '</span>' +
