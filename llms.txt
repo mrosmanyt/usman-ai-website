@@ -9,11 +9,12 @@ Usman AI is an online store for AI tools and subscriptions (ChatGPT, Gemini, Goo
 - Contact: https://www.usmanai.store/contact-us/
 - Privacy policy: https://www.usmanai.store/privacy.html
 - Terms: https://www.usmanai.store/terms.html
-- Blog & guides (50 guides, updated 2026-12-22): https://www.usmanai.store/blog/
+- Blog & guides (45 guides, updated 2026-12-22): https://www.usmanai.store/blog/
 - Blog RSS feed: https://www.usmanai.store/blog/feed.xml
 
+
 ## Blog
-Guides on AI tools, Adobe Creative Cloud, Google AI Ultra, CapCut Pro, Canva, Coursera and travel from Pakistan, with PKR prices and WhatsApp ordering. Latest batch: 50 guides published 2026-12-22 (AI Tools 15, Tour & Travel 5, Coursera 5, Adobe Creative Cloud 10, Google AI Ultra 5, CapCut Pro 5, Canva 5).
+Guides on AI tools, Adobe Creative Cloud, Google AI Ultra, CapCut Pro, Canva and Coursera, with PKR prices and WhatsApp ordering. 45 guides; latest batch 45 guides published 2026-12-22 (AI Tools, Coursera, Adobe Creative Cloud, Google AI Ultra, CapCut Pro, Canva; no tour/travel section).
 
 ## Contact
 - WhatsApp: +92 341 0133433 (https://wa.me/923410133433)
