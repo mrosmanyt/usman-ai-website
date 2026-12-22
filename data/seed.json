@@ -533,17 +533,92 @@
     "image": ""
    },
    {
+    "id": "chatgpt-plus-1m",
+    "name": "ChatGPT Plus",
+    "category": "ai-chat",
+    "duration": "1 Month Plan",
+    "price": 2800,
+    "originalPrice": 2800,
+    "setup": "Ready-Made Account",
+    "desc": "ChatGPT Plus for 1 month with a 25-day warranty. Full Plus access: the latest OpenAI models, higher limits, image generation, custom GPTs and advanced voice — no international credit card needed.",
+    "specs": "25 Days Warranty\nFull ChatGPT Plus Access\nLatest Models & Higher Limits\nCustom GPTs & Image Generation",
+    "stock": "in",
+    "ribbon": "",
+    "badge": "",
+    "image": ""
+   },
+   {
     "id": "gemini-pro-12m",
     "name": "Gemini Pro 1 Year",
     "category": "ai-chat",
     "duration": "12 Months Plan",
-    "price": 1500,
-    "originalPrice": 3000,
+    "price": 1800,
+    "originalPrice": 1800,
     "setup": "Activated on Client Email",
     "desc": "Google AI Pro (Gemini Pro) for 1 year, activated on your own Google email. Use the Gemini app with Pro features and Google Workspace integration.",
     "specs": "Activated on Your Email\nGoogle AI Pro / Gemini Pro Access\n12 Months Validity\nGmail & Google Docs Integration",
     "stock": "in",
     "ribbon": "bestseller",
+    "badge": "",
+    "image": ""
+   },
+   {
+    "id": "google-storage-5tb-18m",
+    "name": "Google Storage 5TB",
+    "category": "vpn-security",
+    "duration": "18 Months Plan",
+    "price": 4500,
+    "originalPrice": 4500,
+    "setup": "Delivered on WhatsApp",
+    "desc": "Google storage only: 5TB of Google space for Drive, Gmail and Google Photos for 18 months. For clients who only need storage, not an AI plan.",
+    "specs": "5TB Google Storage\n18 Months Validity\nDrive, Gmail & Google Photos Space\nSetup Help on WhatsApp",
+    "stock": "in",
+    "ribbon": "",
+    "badge": "",
+    "image": ""
+   },
+   {
+    "id": "antigravity-18m",
+    "name": "Google Antigravity",
+    "category": "ai-coding",
+    "duration": "18 Months Plan",
+    "price": 4300,
+    "originalPrice": 4300,
+    "setup": "Delivered on WhatsApp",
+    "desc": "Standalone Google Antigravity plan for 18 months. For clients who only want Antigravity, without buying a Google AI Ultra bundle.",
+    "specs": "Google Antigravity Access\n18 Months Validity\nStandalone Plan, No Ultra Bundle\nSetup Help on WhatsApp",
+    "stock": "in",
+    "ribbon": "",
+    "badge": "",
+    "image": ""
+   },
+   {
+    "id": "antigravity-12m",
+    "name": "Google Antigravity",
+    "category": "ai-coding",
+    "duration": "12 Months Plan",
+    "price": 3500,
+    "originalPrice": 3500,
+    "setup": "Delivered on WhatsApp",
+    "desc": "Standalone Google Antigravity plan for 1 year. For clients who only want Antigravity, without buying a Google AI Ultra bundle.",
+    "specs": "Google Antigravity Access\n12 Months Validity\nStandalone Plan, No Ultra Bundle\nSetup Help on WhatsApp",
+    "stock": "in",
+    "ribbon": "",
+    "badge": "",
+    "image": ""
+   },
+   {
+    "id": "pubg-uc-475",
+    "name": "PUBG UC 475",
+    "category": "entertainment",
+    "duration": "475 UC Top-Up",
+    "price": 1650,
+    "originalPrice": 1650,
+    "setup": "Delivered to PUBG Player ID",
+    "desc": "475 PUBG Mobile UC (Unknown Cash) topped up directly into your own PUBG account for Rs 1,650. We only need your PUBG Player ID (your account number) — no login, no password, nothing else.",
+    "specs": "475 UC In-Game Credit\nOnly Player ID Needed — No Login\nDelivered Into Your Own PUBG Account\nOrder Confirmed on WhatsApp",
+    "stock": "in",
+    "ribbon": "",
     "badge": "",
     "image": ""
    },
@@ -579,14 +654,14 @@
    },
    {
     "id": "google-veo3-ultra-5x",
-    "name": "Google Veo 3 Ultra (Flow Ultra 5x Plan)",
+    "name": "Google AI Ultra 5x Antigravity Plan",
     "category": "ai-chat",
     "duration": "1 Month Plan",
-    "price": 15000,
+    "price": 19450,
     "originalPrice": 30000,
     "setup": "Delivered on WhatsApp",
-    "desc": "Google's Flow Ultra 5x plan 🚀 — Veo 3 video generation with 5x Flow usage, Google Antigravity, Gemini Ultra and all Google AI Ultra features. This is the smaller 5X Ultra tier; the 20X Full Max Ultra Plan is the bigger, maximum tier.",
-    "specs": "15 Days Full Warranty\nFlow Ultra 5x Usage\nVeo 3 Video Generation\nGoogle Antigravity Included\nGemini Ultra & All Ultra Features",
+    "desc": "Google AI Ultra 5x Antigravity plan 🚀 — Veo 3 video generation with 5x Flow usage, Google Antigravity, Gemini Ultra and all Google AI Ultra features. Rs 19,450 (≈ $70) for 1 month; bulk price Rs 16,650 (≈ $60) each when you buy 5 or more accounts. This is the smaller 5x Ultra tier; the 20x Antigravity plan is the bigger, maximum tier.",
+    "specs": "15 Days Full Warranty\nFlow Ultra 5x Usage\nVeo 3 Video Generation\nGoogle Antigravity Included\nGemini Ultra & All Ultra Features\nBulk (5+ Accounts): Rs 16,650 ≈ $60",
     "stock": "in",
     "ribbon": "",
     "badge": "",
@@ -594,14 +669,14 @@
    },
    {
     "id": "google-veo3-ultra-20x",
-    "name": "Google Veo 3 Ultra (Flow Ultra 20x Plan)",
+    "name": "Google AI Ultra 20x Antigravity Plan",
     "category": "ai-chat",
     "duration": "1 Month Plan",
-    "price": 30000,
+    "price": 44450,
     "originalPrice": 60000,
     "setup": "Delivered on WhatsApp",
-    "desc": "The 20X Full Max Ultra Plan 🚀 — Google's Flow Ultra 20x plan: Veo 3 video generation with 20x Flow usage, Google Antigravity, Gemini Ultra and all Google AI Ultra features. This is the full, maximum Ultra tier; the 5x plan below is the smaller Ultra tier.",
-    "specs": "15 Days Full Warranty\nFlow Ultra 20x Usage\nVeo 3 Video Generation\nGoogle Antigravity Included\nGemini Ultra & All Ultra Features",
+    "desc": "Google AI Ultra 20x Antigravity plan 🚀 — the full, maximum Ultra tier: Veo 3 video generation with 20x Flow usage, Google Antigravity, Gemini Ultra and all Google AI Ultra features. Rs 44,450 (≈ $160) for 1 month; bulk price Rs 41,650 (≈ $150) each when you buy 5 or more accounts. The 5x Antigravity plan is the smaller Ultra tier.",
+    "specs": "15 Days Full Warranty\nFlow Ultra 20x Usage\nVeo 3 Video Generation\nGoogle Antigravity Included\nGemini Ultra & All Ultra Features\nBulk (5+ Accounts): Rs 41,650 ≈ $150",
     "stock": "in",
     "ribbon": "",
     "badge": "",
@@ -627,11 +702,11 @@
     "name": "CapCut Pro 1 Month",
     "category": "creative",
     "duration": "1 Month",
-    "price": 800,
+    "price": 799,
     "originalPrice": 2000,
     "setup": "2 Devices Login",
     "desc": "CapCut Pro 1 Month • 2 Devices • Premium Features • Instant Delivery • Warranty Available.",
-    "specs": "2 Devices Supported\n25 Days Warranty\nPro Video Effects & 4K Export\nManual Fast Delivery",
+    "specs": "2 Devices Supported\n27 Days Warranty\nPro Video Effects & 4K Export\nManual Fast Delivery",
     "stock": "in",
     "ribbon": "bestseller",
     "badge": "",
@@ -672,8 +747,8 @@
     "name": "vidIQ Max",
     "category": "video-audio",
     "duration": "1 Month Plan",
-    "price": 1500,
-    "originalPrice": 1500,
+    "price": 2200,
+    "originalPrice": 2200,
     "setup": "Delivered on WhatsApp",
     "desc": "vidIQ's top plan for YouTube creators: keyword research, AI video ideas, title and tag tools, competitor tracking and channel analytics.",
     "specs": "vidIQ Max Plan Features\nKeyword Research & SEO Scores\nDaily AI Video Ideas\nCompetitor & Trend Tracking",
@@ -746,12 +821,12 @@
     "id": "heygen-200",
     "name": "HeyGen Creator Plan",
     "category": "video-audio",
-    "duration": "200 Credits Plan",
-    "price": 5800,
+    "duration": "600 Credits Plan",
+    "price": 5400,
     "originalPrice": 12000,
     "setup": "Private Account",
     "desc": "Create professional AI videos using realistic talking avatars, high-fidelity voice cloning, and text-to-video generation.",
-    "specs": "200 Video Credits Included\n80+ Realistic AI Avatars\nVoice Cloning Capabilities\n1080p Full-HD Rendering",
+    "specs": "600 Video Credits Included\n80+ Realistic AI Avatars\nVoice Cloning Capabilities\n1080p Full-HD Rendering",
     "stock": "in",
     "ribbon": "",
     "badge": "",
@@ -762,7 +837,7 @@
     "name": "Kling AI Standard Plan",
     "category": "video-audio",
     "duration": "660 Credits Monthly",
-    "price": 1300,
+    "price": 1800,
     "originalPrice": 4000,
     "setup": "Premium Account",
     "desc": "Leading-edge video generation AI tool. Allows you to generate highly photorealistic, high-frame-rate videos from text prompts.",
@@ -776,7 +851,7 @@
     "id": "lovable-200",
     "name": "Lovable Pro Monthly",
     "category": "ai-coding",
-    "duration": "200 Credits Plan",
+    "duration": "600 Credits Plan",
     "price": 3500,
     "originalPrice": 9000,
     "setup": "Activated on Client Email",
@@ -942,7 +1017,7 @@
     "name": "Canva Admin Panel",
     "category": "creative",
     "duration": "12 Months Plan",
-    "price": 4500,
+    "price": 9000,
     "originalPrice": 15000,
     "setup": "Admin Panel Access",
     "desc": "Get an enterprise-level admin dashboard supporting up to 500 premium student/team seats. Ideal for resellers or business managers.",
@@ -1047,7 +1122,7 @@
     "name": "LinkedIn Career",
     "category": "creative",
     "duration": "3 Months Plan",
-    "price": 800,
+    "price": 2500,
     "originalPrice": 9000,
     "setup": "Professional Premium",
     "desc": "Boost your job application search. Includes competitive applicant analytics, profile highlights, and 5 InMail messages per month.",
@@ -1092,7 +1167,7 @@
     "name": "Adobe Full Bundle Plan",
     "category": "creative",
     "duration": "3 Months Plan",
-    "price": 4000,
+    "price": 5400,
     "originalPrice": 15000,
     "setup": "Creative Cloud Suite",
     "desc": "Short duration bundle. Access Photoshop, Premiere, and all major Adobe apps with high-speed cloud sync.",
@@ -1107,7 +1182,7 @@
     "name": "Adobe Full Bundle Plan",
     "category": "creative",
     "duration": "6 Months Plan",
-    "price": 7000,
+    "price": 6500,
     "originalPrice": 26000,
     "setup": "Creative Cloud Suite",
     "desc": "Mid-term bundle. 6 months complete Creative Cloud access activated on client email with full warranty.",
@@ -1227,7 +1302,7 @@
     "name": "LinkedIn Career",
     "category": "creative",
     "duration": "3 Months Plan",
-    "price": 1800,
+    "price": 2500,
     "originalPrice": 9000,
     "setup": "Professional Premium",
     "desc": "Get stand-out status for job applications, direct InMail credits, profile view insights, and LinkedIn Learning.",
@@ -1268,11 +1343,26 @@
     "image": ""
    },
    {
+    "id": "adobe-cc-1m",
+    "name": "Adobe Creative Cloud",
+    "category": "creative",
+    "duration": "1 Month Plan",
+    "price": 1999,
+    "originalPrice": 16000,
+    "setup": "Activated on Client Email",
+    "desc": "Access 20+ Adobe desktop and mobile creative apps including Photoshop, Illustrator, Premiere Pro.",
+    "specs": "Photoshop, Premiere, Illustrator\nAdobe Firefly AI credits\n100GB Cloud Storage sync\n1 Month Full Warranty",
+    "stock": "in",
+    "ribbon": "",
+    "badge": "",
+    "image": ""
+   },
+   {
     "id": "adobe-cc-4m",
     "name": "Adobe Creative Cloud",
     "category": "creative",
     "duration": "4 Months Plan",
-    "price": 3900,
+    "price": 5499,
     "originalPrice": 16000,
     "setup": "Activated on Client Email",
     "desc": "Access 20+ Adobe desktop and mobile creative apps including Photoshop, Illustrator, Premiere Pro.",
@@ -1287,7 +1377,7 @@
     "name": "Coursera Plus Premium",
     "category": "entertainment",
     "duration": "12 Months Plan",
-    "price": 3200,
+    "price": 4400,
     "originalPrice": 12000,
     "setup": "Private Activation",
     "desc": "Unlimited access to 7,000+ courses, guided projects, and professional certificates from top universities.",
@@ -1473,7 +1563,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "claude-api-10m-1d",
@@ -1486,7 +1578,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "claude-api-50m-1d",
@@ -1499,7 +1593,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "claude-api-100m-3d",
@@ -1512,7 +1608,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "claude-api-200m-1d",
@@ -1525,7 +1623,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "claude-api-500m-1d",
@@ -1538,7 +1638,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "claude-api-1b-30d",
@@ -1551,7 +1653,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "claude-api-500-credits",
@@ -1564,7 +1668,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "muse-ai-1b",
@@ -1586,11 +1692,26 @@
     "name": "Muse AI 31B Tokens",
     "category": "ai-chat",
     "duration": "31B Tokens Pack",
-    "price": 1500,
-    "originalPrice": 1500,
+    "price": 2000,
+    "originalPrice": 2000,
     "setup": "API Key Access",
     "desc": "Muse AI token pack with 31 billion (31B) tokens. Delivery and setup details are shared on WhatsApp after ordering.",
     "specs": "31B Muse AI tokens\nToken pack\nPaid once in PKR\nSetup help on WhatsApp",
+    "stock": "in",
+    "ribbon": "",
+    "badge": "",
+    "image": ""
+   },
+   {
+    "id": "muse-ai-refill",
+    "name": "Muse AI Token Refill",
+    "category": "ai-chat",
+    "duration": "Refill - per 1B tokens",
+    "price": 500,
+    "originalPrice": 500,
+    "setup": "API Key Access",
+    "desc": "Top up your existing Muse AI API key instead of buying a new pack. Refilling costs Rs 500 per billion (1B) tokens - tell us how many billion tokens you want added and we refill the same key.",
+    "specs": "Rs 500 per billion (1B) tokens refilled\nAdded to your existing Muse AI key\nNo new pack or new key needed\nRefill confirmed on WhatsApp",
     "stock": "in",
     "ribbon": "",
     "badge": "",
@@ -1616,8 +1737,8 @@
     "name": "vidIQ Boost",
     "category": "video-audio",
     "duration": "1 Month Plan",
-    "price": 700,
-    "originalPrice": 700,
+    "price": 1500,
+    "originalPrice": 1500,
     "setup": "Delivered on WhatsApp",
     "desc": "vidIQ Boost plan for YouTube creators: keyword research, AI video ideas, SEO scores and competitor tracking at a lower price than Max.",
     "specs": "vidIQ Boost Plan Features\nKeyword Research & SEO Scores\nAI Video Ideas\nSetup Help on WhatsApp",
@@ -1646,8 +1767,8 @@
     "name": "ElevenLabs Creator",
     "category": "video-audio",
     "duration": "3 Months Plan",
-    "price": 3600,
-    "originalPrice": 3600,
+    "price": 6500,
+    "originalPrice": 6500,
     "setup": "Private Account",
     "desc": "ElevenLabs Creator plan for 3 months with 131k credits per month for text-to-speech, voice cloning and dubbing.",
     "specs": "131k Credits Monthly\n3 Months Validity\nCreator Plan Features\nSetup Help on WhatsApp",
@@ -1871,8 +1992,8 @@
     "name": "CapCut Pro Team",
     "category": "creative",
     "duration": "1 Month Plan",
-    "price": 650,
-    "originalPrice": 650,
+    "price": 799,
+    "originalPrice": 799,
     "setup": "Team Invite",
     "desc": "CapCut Pro through a team workspace for 1 month: Pro effects, AI tools and high-resolution exports.",
     "specs": "Pro Features via Team\nAI Editing Tools\nHigh-Resolution Exports\n1 Month Validity",
@@ -2051,8 +2172,8 @@
     "name": "Gemini Plus",
     "category": "ai-chat",
     "duration": "12 Months Plan",
-    "price": 600,
-    "originalPrice": 600,
+    "price": 3500,
+    "originalPrice": 3500,
     "setup": "Activation Link",
     "desc": "Google Gemini Plus for 12 months, delivered as an activation link. A lower-cost Gemini plan than Pro, for everyday chat and study.",
     "specs": "Gemini Plus features\n12 months via activation link\nNot the same as Gemini Pro on your Gmail\nWarranty confirmed on WhatsApp",
@@ -2066,11 +2187,26 @@
     "name": "Gemini Plus",
     "category": "ai-chat",
     "duration": "6 Months Plan",
-    "price": 650,
-    "originalPrice": 650,
+    "price": 1500,
+    "originalPrice": 1500,
     "setup": "Activation Link",
     "desc": "Google Gemini Plus for 6 months, delivered as an activation link. A shorter Gemini Plus plan than the 12-month link.",
     "specs": "Gemini Plus features\n6 months via activation link\nNot the same as Gemini Pro on your Gmail\nWarranty confirmed on WhatsApp",
+    "stock": "in",
+    "ribbon": "",
+    "badge": "",
+    "image": ""
+   },
+   {
+    "id": "gemini-pro-18m",
+    "name": "Gemini Pro 18 Months",
+    "category": "ai-chat",
+    "duration": "18 Months Plan",
+    "price": 2400,
+    "originalPrice": 2400,
+    "setup": "Activated on Client Email",
+    "desc": "Google AI Pro (Gemini Pro) for 18 months, activated on your own Google email. Use the Gemini app with Pro features and Google Workspace integration.",
+    "specs": "Gemini Pro for 18 months\n18 Months Validity\nActivated on your email\nWarranty covers the stated access",
     "stock": "in",
     "ribbon": "",
     "badge": "",
@@ -2222,7 +2358,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "render-50-credits",
@@ -2245,12 +2383,14 @@
     "category": "ai-chat",
     "duration": "2 plans",
     "setup": "Plan confirmed on WhatsApp",
-    "desc": "Muse AI is also sold as a two-plan menu. This row has no single price. The 1B and 31B packs on this page keep their listed PKR prices.",
-    "specs": "Two Muse AI plans in one menu\nPrice on request\nSeparate from the priced 1B and 31B packs\nSetup help on WhatsApp",
+    "desc": "Muse AI is also sold as a two-plan menu. This row has no single price. The 1B and 31B packs on this page keep their listed PKR prices. Token refills are Rs 500 per billion tokens.",
+    "specs": "Two Muse AI plans in one menu\nPrice on request\nRefills at Rs 500 per billion (1B) tokens\nSeparate from the priced 1B and 31B packs\nSetup help on WhatsApp",
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "ms365-admin-1y",
@@ -2278,7 +2418,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "codex-api-100m-1d",
@@ -2291,7 +2433,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "codex-api-200m-1d",
@@ -2304,7 +2448,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "codex-api-500m-1d",
@@ -2317,7 +2463,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "codex-api-1b-14d",
@@ -2330,7 +2478,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "codex-astra6-50-1m",
@@ -2343,7 +2493,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "codex-astra6-100-1m",
@@ -2356,7 +2508,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "codex-astra6-200-1m",
@@ -2369,7 +2523,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "codex-astra6-500-1m",
@@ -2382,7 +2538,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "linkedin-all-plans",
@@ -2395,7 +2553,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "manus-pro-1m",
@@ -2588,7 +2748,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "claude-api-1b-7d",
@@ -2601,7 +2763,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "claude-codex-100-7d",
@@ -2614,7 +2778,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "claude-api-50-token-1m",
@@ -2627,7 +2793,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "claude-kiro-100-1m",
@@ -2640,7 +2808,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    },
    {
     "id": "claude-kiro-200-1m",
@@ -2653,7 +2823,9 @@
     "stock": "in",
     "ribbon": "",
     "badge": "",
-    "image": ""
+    "image": "",
+    "price": null,
+    "originalPrice": null
    }
   ]
  },
